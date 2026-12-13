@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Sohaib Mehmood</h1>
 <h3 align="center">A passionate Full Stack Developer and Machine Learning Enthusiest from Pakistan.</h3>
 
-- 📫 How to reach me **sohaibmaan048@outlook.com**
+- 📫 How to reach me **sohaibmaan048@hotmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
